@@ -1,0 +1,17 @@
+type Sticker {
+
+    id: ID
+    playerName: String
+    country: String
+    position: String
+    image: String
+    extra: String
+    team: String
+}
+
+type Query {
+
+    allStickers: [Sticker]
+
+    stickersByCountry(country: String): [Sticker]
+}
